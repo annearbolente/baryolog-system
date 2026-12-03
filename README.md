@@ -1,26 +1,21 @@
-# baryolog-system
+## Challenge Task: Undo a Mistake
 
-# Baryolog
+I committed `about_me.py` with a typo ("progamming") in the first commit, then fixed it in a second commit.
 
-**Baryolog** is a web-based barangay profiling system that keeps resident and household records in one organized, searchable place.
+### `git log --oneline`
 
-## Problem
+```
+aad8a87 Fix typo in about_me.py
+ec941aa Add about_me.py
+```
 
-Many barangays still record resident information on paper or in scattered spreadsheets. This makes it slow to find a record, easy to lose or duplicate data, and hard to produce accurate reports for certificates, programs, and planning.
+This shows my commit history in short form, newest first. Each line has a short commit ID and the commit message. `ec941aa` is the commit that contains the typo, and `aad8a87` is the commit that fixed it.
 
-## Target Users
+### `git diff HEAD~1`
 
-- **Barangay officials and staff** who manage resident records and issue documents
-- **Residents** who need their information on file and updated
-- **Barangay administrators** who need reports and statistics for decision-making
+```
+-I love progamming in Python.
++I love programming in Python.
+```
 
-## Main Features
-
-1. **Resident and Household Profiling:** Add, view, update, and archive resident records grouped by household.
-2. **Search and Filter:** Quickly find residents by name, purok or zone, age group, or other details.
-3. **Reports and Statistics:** Generate summaries such as population count, age distribution, and number of households.
-
-## Team
-
-- Anne Patrice P. Arbolente (Backend Developer)
-- Francheska Eunice Diaz (Frontend Developer)
+This compares the current version of the files with the commit before it (`HEAD~1`). The line starting with `-` (red) was removed, and the line starting with `+` (green) was added. So the diff shows that the misspelled word "progamming" was replaced with "programming".
