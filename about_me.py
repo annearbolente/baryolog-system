@@ -11,6 +11,6 @@ Age      : {age}
 Language : {language}
 ==============================
 
-I love progamming in Python.
+I love programming in Python.
 
 """)
