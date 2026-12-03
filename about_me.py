@@ -10,4 +10,7 @@ Name     : {name}
 Age      : {age}
 Language : {language}
 ==============================
+
+I love progamming in Python.
+
 """)
